@@ -378,7 +378,7 @@ html:not(:lang(zh)) :is(h1,h2){word-spacing:.06em}
 }
 @media(min-width:901px){
   .scene{left:0;mask-image:linear-gradient(to right,transparent,#000 22%)}
-  .stage:before{background:linear-gradient(90deg,#fff3e8f5,#fff3e8cc 28%,transparent 51%),linear-gradient(0deg,#321524c9,transparent 16%)}
+  .stage:before{background:linear-gradient(0deg,#281424e8,transparent 16%),linear-gradient(90deg,#fff3e8f5,#fff3e8cc 28%,transparent 51%)}
   html:lang(en) h1{font-size:min(6.6vw,13svh,144px)}
   html:lang(pl) h1{font-size:min(7.7vw,14svh,160px)}
 }
