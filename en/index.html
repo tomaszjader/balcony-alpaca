@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BalconyAlpaca — Alpacas on the Balcony</title>
+  <meta name="description" content="Meet Cloud and Cinnamon, the ninth-floor alpacas. Scroll through their film, listen to the pair and plan a striped scarf with the knitting timer.">
+  <meta name="theme-color" content="#fffdf7">
+  <link rel="canonical" href="https://tomaszjader.github.io/balcony-alpaca/en/">
+  <link rel="alternate" hreflang="pl" href="https://tomaszjader.github.io/balcony-alpaca/">
+  <link rel="alternate" hreflang="en" href="https://tomaszjader.github.io/balcony-alpaca/en/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tomaszjader.github.io/balcony-alpaca/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://tomaszjader.github.io/balcony-alpaca/">
+  <meta property="og:url" content="https://tomaszjader.github.io/balcony-alpaca/en/">
+  <meta property="og:title" content="BalconyAlpaca — Alpacas on the Balcony">
+  <meta property="og:description" content="Two alpacas, one scarf. Who gets to pick the next stripe?">
+  <meta property="og:image" content="https://tomaszjader.github.io/balcony-alpaca/assets/balkon.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../alpaca.svg" type="image/svg+xml">
+  <link rel="preload" href="../fonts/serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../style.css?v=1">
+  <script defer src="../app.js?v=1"></script>
+</head>
+<body id="start">
+<a class="skip" href="#alpaki">Skip to content</a>
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="sound" viewBox="0 0 24 24"><path d="M3 10v4m4-8v12m5-15v18m5-15v12m4-8v4"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><path d="M2 17h20M6 21h12M6 17a6 6 0 0 1 12 0M12 3v4M3 7l3 3m15-3-3 3M1 13l2 1m20-1-2 1"/></symbol>
+</svg>
+<header>
+  <div class="bar">
+    <a class="brand" href="#start"><img src="../alpaca.svg" width="48" height="42" alt="">Balcony<span>Alpaca</span></a>
+    <nav id="nav" aria-label="Main menu">
+      <a href="#alpaki">Meet the pair</a>
+      <a href="#kalkulator">Scarf planner</a>
+      <a href="#pytania">FAQ</a>
+      <a class="mobile-contact" href="#kontakt">Contact</a>
+    </nav>
+    <a href="#kontakt" class="pill top">Contact <svg class="up"><use href="#arrow"/></svg></a>
+    <details class="language">
+      <summary aria-label="Choose language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>EN<i></i></summary>
+      <div>
+        <a href="../" lang="pl" hreflang="pl">Polski</a>
+        <a href="../en/" lang="en" hreflang="en" aria-current="page">English</a>
+        <a href="../zh/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+      </div>
+    </details>
+    <button class="toggle" hidden aria-controls="nav" aria-expanded="false" aria-label="Menu"><i></i><i></i></button>
+  </div>
+</header>
+<main>
+  <section class="reel" aria-label="A morning with Cloud and Cinnamon">
+    <div class="stage">
+      <div class="scene">
+        <img src="../assets/balkon.jpg" alt="A white alpaca and a cinnamon-brown alpaca peek over the balcony wall in the morning sun." fetchpriority="high" width="1920" height="1080">
+        <video playsinline preload="none" muted aria-hidden="true"></video>
+      </div>
+      <div class="intro">
+        <div class="kicker"><svg><use href="#sun"/></svg> Morning on the ninth floor</div>
+        <h1>Alpacas on <br><em>the balcony.</em></h1>
+        <p>Cloud wants a white scarf.<br>Cinnamon has other ideas.</p>
+        <div class="actions">
+          <a class="pill" href="#alpaki">Meet the pair <svg class="down"><use href="#arrow"/></svg></a>
+          <button id="listen" hidden><span><svg><use href="#sound"/></svg></span><b>Listen</b></button>
+        </div>
+        <span id="sound-status" role="status"></span>
+      </div>
+      <div class="strip" hidden>
+        <a href="#alpaki" class="scroll"><svg class="down"><use href="#arrow"/></svg>Scroll to bring the scene to life</a>
+        <div class="meter" aria-hidden="true"><span id="time">0:00</span><i></i>0:05</div>
+      </div>
+    </div>
+  </section>
+  <section id="alpaki" class="wrap duo">
+    <figure>
+      <img src="../assets/duet.jpg" alt="Cloud, in white, and Cinnamon, in brown, touch noses above the rooftops." width="800" height="1001" loading="lazy">
+      <figcaption>Cloud &amp; Cinnamon</figcaption>
+    </figure>
+    <div>
+      <div class="kicker">Around the neighbourhood</div>
+      <h2>A truce<br><em>in stripes.</em></h2>
+      <p>Hania took her basket of yarn out onto the ninth-floor balcony. “Which colour?” Cloud nudged the white ball with her nose. Cinnamon promptly pushed the brown one forward.</p>
+      <p>Every four rows, a different nose appears beside the needles. The scarf is a metre long now. Hania still has no idea who it’s for.</p>
+      <a class="link" href="#kalkulator">Plan your scarf <svg class="down"><use href="#arrow"/></svg></a>
+    </div>
+  </section>
+  <section id="kalkulator" class="knit">
+    <div class="wrap">
+      <div class="kicker">Knitting planner and timer</div>
+      <h2>How long for <em>one scarf?</em></h2>
+      <p>Choose a scarf length, a session time and how many centimetres you usually knit in that time. We budget one full session per evening.</p>
+      <form class="calc">
+        <div class="controls">
+          <label for="length">Scarf length <output for="length">160 cm</output></label>
+          <input type="range" id="length" min="20" max="250" value="160">
+          <label for="minutes">Time per session <output for="minutes">25 min</output></label>
+          <input type="range" id="minutes" min="1" max="90" value="25">
+          <label for="rate">Length per session <output for="rate">10 cm</output></label>
+          <input type="range" id="rate" min="1" max="40" value="10">
+          <small>Changing the session time resets the timer.</small>
+          <button type="reset">Reset</button>
+        </div>
+        <div class="result" aria-live="polite" aria-atomic="true">
+          <h3>Time to set aside</h3>
+          <strong id="total">6 hr 40 min</strong>
+          <div class="split">Evenings <b id="sessions">16</b></div>
+          <div class="split">Last evening <b id="last">10 cm</b></div>
+        </div>
+        <div class="timer" hidden>
+          <div class="clock"><span>Time left</span><b role="timer" id="clock">25:00</b></div>
+          <div class="track"><progress value="0" max="1" aria-label="Knitting session progress"></progress><span id="notice" role="status"></span></div>
+          <button type="button" class="pill" id="play">Start knitting</button>
+          <button type="button" id="restart">Reset timer</button>
+        </div>
+      </form>
+    </div>
+  </section>
+  <section class="wrap duo faq" id="pytania">
+    <div>
+      <div class="kicker">Questions from the neighbours</div>
+      <h2>Who gets <em>the scarf?</em></h2>
+      <details open><summary>Has anyone claimed the scarf?</summary>
+        <p>Cloud has claimed the white end. Cinnamon is holding on to the brown one. Hania is measuring the distance between them.</p></details>
+      <details><summary>Do the alpacas really live on a balcony?</summary>
+        <p>Cloud and Cinnamon are fictional neighbours. The images, film and sound were created with Higgsfield. No alpaca had to ride the lift.</p></details>
+      <details><summary>How do I hear the alpacas?</summary>
+        <p>Choose “Listen” at the top to play the film with sound. Scrolling moves the film forwards or backwards in silence. With reduced motion on, the film only plays when you start it.</p></details>
+      <details><summary>How does the timer work?</summary>
+        <p>Choose a duration and select “Start knitting”. You can pause and resume. Leave the page open to see a message when time is up.</p></details>
+    </div>
+    <figure><img src="../assets/szalik.jpg" alt="A white and brown striped scarf hangs over a basket of yarn beside a pot of flowers." width="720" height="901" loading="lazy"></figure>
+  </section>
+  <section id="kontakt">
+    <div class="wrap duo">
+      <div><div class="kicker">Contact</div>
+        <h2>Post for the<br><em>ninth floor.</em></h2>
+        <p>Which colour should come next? Write to the creator of this page. Hania has room for one more ball of yarn.</p>
+        <a class="link" href="mailto:tomasz.jader@gmail.com">tomasz.jader@gmail.com <svg class="up"><use href="#arrow"/></svg></a>
+      </div>
+      <form id="letter" hidden>
+        <label for="name">Name</label><input id="name" autocomplete="given-name" required maxlength="60" placeholder="What’s your name?">
+        <label for="message">Message</label><textarea id="message" rows="4" required maxlength="1000" placeholder="Dear Cloud and Cinnamon…"></textarea>
+        <div class="actions"><button type="submit" class="pill">Open email app <svg class="up"><use href="#arrow"/></svg></button>
+        <button id="copy" type="button">Copy message</button></div>
+        <small role="status">You’ll review and send the message in your email app.</small>
+      </form>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <a class="brand" href="#start"><img src="../alpaca.svg" alt="" width="44" height="40">Balcony<span>Alpaca</span></a>
+  <a href="#start">Back to top ↑</a>
+  <div class="balconies" role="navigation" aria-labelledby="balconies-title">
+    <strong class="balconies-title" id="balconies-title">Other balconies</strong>
+    <div class="balconies-list">
+      <a href="https://tomaszjader.github.io/balcony-farm/en/" hreflang="en">BalconyFarm <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-cow/en/" hreflang="en">BalconyCow <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-pig/en/" hreflang="en">BalconyPig <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-cat/en/" hreflang="en">BalconyCat <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-capybara/en/" hreflang="en">BalconyCapybara <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-rat/en/" hreflang="en">BalconyRat <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-dog/en/" hreflang="en">BalconyDog <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
+

@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BalconyAlpaca — Alpaki na balkonie</title>
+  <meta name="description" content="Poznaj Chmurkę i Cynamona, dwie alpaki z dziewiątego piętra. Przewiń film, posłuchaj duetu i zaplanuj dzierganie szalika w paski.">
+  <meta name="theme-color" content="#fffdf7">
+  <link rel="canonical" href="https://tomaszjader.github.io/balcony-alpaca/">
+  <link rel="alternate" hreflang="pl" href="https://tomaszjader.github.io/balcony-alpaca/">
+  <link rel="alternate" hreflang="en" href="https://tomaszjader.github.io/balcony-alpaca/en/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tomaszjader.github.io/balcony-alpaca/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://tomaszjader.github.io/balcony-alpaca/">
+  <meta property="og:url" content="https://tomaszjader.github.io/balcony-alpaca/">
+  <meta property="og:title" content="BalconyAlpaca — Alpaki na balkonie">
+  <meta property="og:description" content="Dwie alpaki, jeden szalik. Kto wybierze kolor następnego paska?">
+  <meta property="og:image" content="https://tomaszjader.github.io/balcony-alpaca/assets/balkon.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="alpaca.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=1">
+  <script defer src="app.js?v=1"></script>
+</head>
+<body id="start">
+<a class="skip" href="#alpaki">Przejdź do treści</a>
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="sound" viewBox="0 0 24 24"><path d="M3 10v4m4-8v12m5-15v18m5-15v12m4-8v4"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><path d="M2 17h20M6 21h12M6 17a6 6 0 0 1 12 0M12 3v4M3 7l3 3m15-3-3 3M1 13l2 1m20-1-2 1"/></symbol>
+</svg>
+<header>
+  <div class="bar">
+    <a class="brand" href="#start"><img src="alpaca.svg" width="48" height="42" alt="">Balcony<span>Alpaca</span></a>
+    <nav id="nav" aria-label="Menu główne">
+      <a href="#alpaki">Poznaj duet</a>
+      <a href="#kalkulator">Szalik</a>
+      <a href="#pytania">Pytania</a>
+      <a class="mobile-contact" href="#kontakt">Kontakt</a>
+    </nav>
+    <a href="#kontakt" class="pill top">Kontakt <svg class="up"><use href="#arrow"/></svg></a>
+    <details class="language">
+      <summary aria-label="Wybierz język"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>PL<i></i></summary>
+      <div>
+        <a href="./" lang="pl" hreflang="pl" aria-current="page">Polski</a>
+        <a href="./en/" lang="en" hreflang="en">English</a>
+        <a href="./zh/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+      </div>
+    </details>
+    <button class="toggle" hidden aria-controls="nav" aria-expanded="false" aria-label="Menu"><i></i><i></i></button>
+  </div>
+</header>
+<main>
+  <section class="reel" aria-label="Poranek z Chmurką i Cynamonem">
+    <div class="stage">
+      <div class="scene">
+        <img src="assets/balkon.jpg" alt="Biała i cynamonowa alpaka wyglądają zza murku balkonu w porannym słońcu." fetchpriority="high" width="1920" height="1080">
+        <video playsinline preload="none" muted aria-hidden="true"></video>
+      </div>
+      <div class="intro">
+        <div class="kicker"><svg><use href="#sun"/></svg> Poranek na dziewiątym piętrze</div>
+        <h1>Alpaki na<br><em>balkonie.</em></h1>
+        <p>Chmurka chce biały szalik.<br>Cynamon ma inny pomysł.</p>
+        <div class="actions">
+          <a class="pill" href="#alpaki">Poznaj duet <svg class="down"><use href="#arrow"/></svg></a>
+          <button id="listen" hidden><span><svg><use href="#sound"/></svg></span><b>Posłuchaj</b></button>
+        </div>
+        <span id="sound-status" role="status"></span>
+      </div>
+      <div class="strip" hidden>
+        <a href="#alpaki" class="scroll"><svg class="down"><use href="#arrow"/></svg>Przewiń, żeby ożywić scenę</a>
+        <div class="meter" aria-hidden="true"><span id="time">0:00</span><i></i>0:05</div>
+      </div>
+    </div>
+  </section>
+  <section id="alpaki" class="wrap duo">
+    <figure>
+      <img src="assets/duet.jpg" alt="Biała Chmurka i brązowy Cynamon stykają się nosami nad dachami miasta." width="800" height="1001" loading="lazy">
+      <figcaption>Chmurka i Cynamon</figcaption>
+    </figure>
+    <div>
+      <div class="kicker">Z życia osiedla</div>
+      <h2>Zgoda<br><em>w paski.</em></h2>
+      <p>Pani Hania z dziewiątego piętra wyniosła na balkon koszyk z włóczką. „Który kolor?” Chmurka trąciła nosem biały motek. Cynamon od razu przysunął brązowy.</p>
+      <p>Od tamtej pory co cztery rządki przy drutach pojawia się inny nos. Szalik ma już metr, a pani Hania wciąż nie wie, dla kogo go robi.</p>
+      <a class="link" href="#kalkulator">Zaplanuj swój szalik <svg class="down"><use href="#arrow"/></svg></a>
+    </div>
+  </section>
+  <section id="kalkulator" class="knit">
+    <div class="wrap">
+      <div class="kicker">Kalkulator i minutnik</div>
+      <h2>Ile wieczorów <em>na szalik?</em></h2>
+      <p>Ustaw długość szalika, czas jednej sesji i liczbę centymetrów, które zwykle wtedy przybywają. Liczymy pełne sesje, po jednej na wieczór.</p>
+      <form class="calc">
+        <div class="controls">
+          <label for="length">Długość szalika <output for="length">160 cm</output></label>
+          <input type="range" id="length" min="20" max="250" value="160">
+          <label for="minutes">Czas jednej sesji <output for="minutes">25 min</output></label>
+          <input type="range" id="minutes" min="1" max="90" value="25">
+          <label for="rate">Przyrost na sesję <output for="rate">10 cm</output></label>
+          <input type="range" id="rate" min="1" max="40" value="10">
+          <small>Zmiana czasu sesji ustawia minutnik od nowa.</small>
+          <button type="reset">Przywróć ustawienia</button>
+        </div>
+        <div class="result" aria-live="polite" aria-atomic="true">
+          <h3>Czas do zarezerwowania</h3>
+          <strong id="total">6 godz. 40 min</strong>
+          <div class="split">Liczba wieczorów <b id="sessions">16</b></div>
+          <div class="split">Na ostatni wieczór <b id="last">10 cm</b></div>
+        </div>
+        <div class="timer" hidden>
+          <div class="clock"><span>Do końca sesji</span><b role="timer" id="clock">25:00</b></div>
+          <div class="track"><progress value="0" max="1" aria-label="Postęp sesji dziergania"></progress><span id="notice" role="status"></span></div>
+          <button type="button" class="pill" id="play">Zacznij sesję</button>
+          <button type="button" id="restart">Od nowa</button>
+        </div>
+      </form>
+    </div>
+  </section>
+  <section class="wrap duo faq" id="pytania">
+    <div>
+      <div class="kicker">Pytania sąsiadów</div>
+      <h2>Kto nosi <em>szalik?</em></h2>
+      <details open><summary>Czy szalik ma już właściciela?</summary>
+        <p>Chmurka twierdzi, że jej jest biały koniec. Cynamon zajął brązowy. Pani Hania właśnie mierzy odległość między nimi.</p></details>
+      <details><summary>Czy alpaki naprawdę mieszkają na balkonie?</summary>
+        <p>Chmurka i Cynamon to bohaterowie wymyślonej historii. Zdjęcia, film i dźwięk powstały w Higgsfieldzie. Żadna alpaka nie musiała jechać windą.</p></details>
+      <details><summary>Jak usłyszeć alpaki?</summary>
+        <p>Wybierz „Posłuchaj” na górze strony. Film zagra z dźwiękiem. Przy przewijaniu w górę i w dół obraz przesuwa się bez dźwięku. W trybie ograniczonego ruchu film włączasz samodzielnie.</p></details>
+      <details><summary>Jak działa minutnik?</summary>
+        <p>Ustaw czas i wybierz „Zacznij sesję”. Odliczanie możesz wstrzymać i wznowić. Zostaw stronę otwartą, a gdy czas minie, zobaczysz komunikat.</p></details>
+    </div>
+    <figure><img src="assets/szalik.jpg" alt="Szalik w białe i brązowe paski zwisa z koszyka pełnego włóczki obok doniczki z kwiatami." width="720" height="901" loading="lazy"></figure>
+  </section>
+  <section id="kontakt">
+    <div class="wrap duo">
+      <div><div class="kicker">Kontakt</div>
+        <h2>Poczta na<br><em>dziewiąte piętro.</em></h2>
+        <p>Jaki kolor dodać do szalika? Napisz do autora strony. Pani Hania ma jeszcze miejsce na jeden motek.</p>
+        <a class="link" href="mailto:tomasz.jader@gmail.com">tomasz.jader@gmail.com <svg class="up"><use href="#arrow"/></svg></a>
+      </div>
+      <form id="letter" hidden>
+        <label for="name">Imię</label><input id="name" autocomplete="given-name" required maxlength="60" placeholder="Jak masz na imię?">
+        <label for="message">Wiadomość</label><textarea id="message" rows="4" required maxlength="1000" placeholder="Droga Chmurko, drogi Cynamonie…"></textarea>
+        <div class="actions"><button type="submit" class="pill">Otwórz pocztę <svg class="up"><use href="#arrow"/></svg></button>
+        <button id="copy" type="button">Kopiuj treść</button></div>
+        <small role="status">Wiadomość wyślesz samodzielnie w swojej aplikacji pocztowej.</small>
+      </form>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <a class="brand" href="#start"><img src="alpaca.svg" alt="" width="44" height="40">Balcony<span>Alpaca</span></a>
+  <a href="#start">Na górę ↑</a>
+  <div class="balconies" role="navigation" aria-labelledby="balconies-title">
+    <strong class="balconies-title" id="balconies-title">Pozostałe balkony</strong>
+    <div class="balconies-list">
+      <a href="https://tomaszjader.github.io/balcony-farm/" hreflang="pl">BalconyFarm <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-cow/" hreflang="pl">BalconyCow <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-pig/" hreflang="pl">BalconyPig <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-cat/" hreflang="pl">BalconyCat <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-capybara/" hreflang="pl">BalconyCapybara <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-rat/" hreflang="pl">BalconyRat <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-dog/" hreflang="pl">BalconyDog <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
+
